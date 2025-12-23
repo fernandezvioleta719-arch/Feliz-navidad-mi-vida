@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti, mi vida — Feliz Navidad 🎄✨</title>
+
+<style>
+  body {
+    margin: 0;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #0b0033, #000010, #000);
+    font-family: 'Arial', sans-serif;
+    color: white;
+    text-align: center;
+  }
+
+  /* Estrellas flotando */
+  .estrella {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: flotar linear infinite;
+  }
+
+  @keyframes flotar {
+    from {
+      transform: translateY(0) translateX(0) scale(1);
+      opacity: 1;
+    }
+    to {
+      transform: translateY(-900px) translateX(200px) scale(0.4);
+      opacity: 0;
+    }
+  }
+
+  .contenedor {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-shadow: 0 0 15px #ff66cc;
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 3em;
+    color: #ffd6ff;
+    margin-bottom: 15px;
+  }
+
+  h2 {
+    font-size: 2.2em;
+    color: #ff66cc;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 1.3em;
+    margin: 10px 0;
+    opacity: 0;
+    animation: aparecer 2s forwards;
+  }
+
+  p:nth-child(3) { animation-delay: 1s; }
+  p:nth-child(4) { animation-delay: 2s; }
+  p:nth-child(5) { animation-delay: 3s; }
+  p:nth-child(6) { animation-delay: 4s; }
+
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  footer {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    font-size: 0.9em;
+    color: #ccc;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+  <h1>🎄 Para ti, mi vida 🎄</h1>
+  <h2>Feliz Navidad ✨</h2>
+
+  <p>Te amo con toda mi alma y con todo mi corazón 💖</p>
+  <p>Eres mi estrella favorita en esta galaxia infinita 💫</p>
+  <p>Mi amor por ti brilla más que cualquier constelación ✨</p>
+  <p>Que esta Navidad esté llena de amor, paz y sonrisas 🎄</p>
+</div>
+
+<footer>
+  
+</footer>
+
+<!-- Música de fondo (YouTube) -->
+<iframe width="1" height="1"
+src="https://www.youtube.com/embed/xA8uVx5iO54?autoplay=1&loop=1&playlist=xA8uVx5iO54&controls=0"
+allow="autoplay; encrypted-media">
+</iframe>
+
+<script>
+  // Crear estrellas
+  for (let i = 0; i < 90; i++) {
+    const star = document.createElement("div");
+    star.className = "estrella";
+    const size = Math.random() * 3 + 2;
+    star.style.width = size + "px";
+    star.style.height = size + "px";
+    star.style.left = Math.random() * window.innerWidth + "px";
+    star.style.top = Math.random() * window.innerHeight + "px";
+    star.style.animationDuration = (Math.random() * 6 + 4) + "s";
+    document.body.appendChild(star);
+  }
+</script>
+
+</body>
+</html>
